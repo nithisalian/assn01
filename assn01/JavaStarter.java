@@ -3,7 +3,7 @@ import java.util.Scanner;
 
 public class JavaStarter {
 
-    // Task 3
+    // Task 3!
     public static double quadFun(double a, double b, int m) {
         return a * m * m + b;
     }
